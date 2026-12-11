@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Uma carta para você</title>
+<meta name="claude:search" content="Carta digital em estilo clássico, em papel envelhecido com letra de caligrafia. Um texto longo e pessoal que se revela aos poucos ao rolar a página. Visual sóbrio e vintage, inspirado em cartas escritas à mão.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#d9c7a8;--bg2:#b89f78;--paper:#f4e8cf;--ink:#1c1008;--soft:#5a4128;--accent:#6b2414;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a2018;--bg2:#17110c}}
+:root[data-theme="dark"]{--bg:#2a2018;--bg2:#17110c}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at center,var(--bg),var(--bg2));font-family:'Cormorant Garamond',Georgia,serif;color:var(--ink);display:flex;justify-content:center;padding:28px 14px}
+#letter{overflow:hidden;isolation:isolate;width:100%;max-width:700px;margin:2vh 0 6vh;padding:clamp(34px,7vw,72px) clamp(24px,7vw,68px);position:relative;color:var(--ink);border-radius:3px;
+background:radial-gradient(ellipse at 20% 6%,rgba(255,255,255,.35),transparent 55%),radial-gradient(ellipse at 92% 96%,rgba(120,80,30,.22),transparent 55%),repeating-linear-gradient(0deg,rgba(120,90,50,.03) 0 2px,transparent 2px 4px),var(--paper);
+box-shadow:0 0 0 1px rgba(120,90,50,.25) inset,0 0 60px rgba(150,110,50,.28) inset,0 24px 50px rgba(0,0,0,.4)}
+#letter::before{content:"";position:absolute;inset:12px;border:1px solid rgba(120,90,50,.35);pointer-events:none}
+.date{text-align:right;font-style:italic;color:var(--soft);font-size:1.1rem}
+.greet{font-family:'Great Vibes',cursive;font-size:clamp(2.2rem,7.5vw,3.4rem);margin:22px 0 6px;line-height:1.2}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--soft);letter-spacing:.6em;margin:22px 0 28px}.orn .ln{flex:1;max-width:120px;height:1px;background:linear-gradient(90deg,transparent,rgba(120,90,50,.6),transparent)}.orn svg{width:40px;height:40px;flex:none}
+.corner{position:absolute;z-index:-1;width:clamp(100px,26vw,170px);height:auto;pointer-events:none;opacity:.6}.corner.tr{top:-24px;right:-20px}.corner.bl{bottom:-24px;left:-20px;transform:rotate(180deg)}
+.ps{margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid rgba(120,90,50,.3);font-style:italic;font-weight:500;color:var(--soft);font-size:clamp(1.1rem,3.2vw,1.3rem);line-height:1.65}.ps .mini{display:inline-block;width:1.5em;height:1.5em;vertical-align:-.4em;margin-right:.3em}
+.p{font-weight:500;margin:0 0 1.35em;font-size:clamp(1.2rem,3.5vw,1.42rem);line-height:1.75;text-indent:1.4em}
+.p.line{font-family:'Great Vibes',cursive;font-size:clamp(1.7rem,5.5vw,2.3rem);text-indent:0;text-align:center;color:var(--accent);line-height:1.35;margin:1.2em 0 1.4em}
+.p.aside{font-style:italic;color:var(--soft);text-indent:0;padding-left:1.1em;border-left:2px solid rgba(120,90,50,.4)}
+.js .p{opacity:0;transform:translateY(16px);transition:opacity .9s ease,transform .9s ease}
+.js .p.in{opacity:1;transform:none}
+.sign{text-align:right;margin-top:2.2rem}
+.sign small{display:block;font-style:italic;color:var(--soft);font-size:1.15rem}
+.sign span{font-family:'Great Vibes',cursive;font-size:clamp(2.4rem,8vw,3.2rem);color:var(--accent)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="pg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#c0527a"/><stop offset=".5" stop-color="#efa9bf"/><stop offset="1" stop-color="#fbe3ea"/></linearGradient>
+<path id="pt" d="M50 50C37 32 41 12 50 3C59 12 63 32 50 50Z" fill="url(#pg)" stroke="#c4607f" stroke-width=".6"/>
+<symbol id="lily" viewBox="0 0 100 100">
+<use href="#pt"/><use href="#pt" transform="rotate(60 50 50)"/><use href="#pt" transform="rotate(120 50 50)"/><use href="#pt" transform="rotate(180 50 50)"/><use href="#pt" transform="rotate(240 50 50)"/><use href="#pt" transform="rotate(300 50 50)"/>
+<g stroke="#b44a6a" stroke-width=".7" opacity=".7" fill="none"><path d="M50 48V14"/><path d="M50 48V14" transform="rotate(60 50 50)"/><path d="M50 48V14" transform="rotate(120 50 50)"/><path d="M50 48V14" transform="rotate(180 50 50)"/><path d="M50 48V14" transform="rotate(240 50 50)"/><path d="M50 48V14" transform="rotate(300 50 50)"/></g>
+<g fill="#8e2f57"><circle cx="50" cy="38" r="1"/><circle cx="47" cy="31" r=".9"/><circle cx="53" cy="29" r=".9"/><circle cx="50" cy="38" r="1" transform="rotate(120 50 50)"/><circle cx="47" cy="31" r=".9" transform="rotate(120 50 50)"/><circle cx="53" cy="29" r=".9" transform="rotate(120 50 50)"/><circle cx="50" cy="38" r="1" transform="rotate(240 50 50)"/><circle cx="47" cy="31" r=".9" transform="rotate(240 50 50)"/><circle cx="53" cy="29" r=".9" transform="rotate(240 50 50)"/></g>
+<g stroke="#e9d9a8" stroke-width="1" fill="none"><path d="M50 50L50 25M50 50L69 31M50 50L31 31M50 50L73 53M50 50L27 53"/></g>
+<g fill="#9b4a1f"><circle cx="50" cy="25" r="2"/><circle cx="69" cy="31" r="2"/><circle cx="31" cy="31" r="2"/><circle cx="73" cy="53" r="2"/><circle cx="27" cy="53" r="2"/></g>
+</symbol>
+</defs></svg>
+<article id="letter">
+  <svg class="corner tr" viewBox="0 0 160 160" aria-hidden="true"><path d="M95 70C70 90 45 100 20 150C60 140 90 115 100 75Z" fill="#8a9b63"/><path d="M110 75C120 105 140 125 155 150C150 115 130 95 110 75Z" fill="#9aab72"/><use href="#lily" x="45" y="0" width="115" height="115"/></svg>
+  <svg class="corner bl" viewBox="0 0 160 160" aria-hidden="true"><path d="M95 70C70 90 45 100 20 150C60 140 90 115 100 75Z" fill="#8a9b63"/><path d="M110 75C120 105 140 125 155 150C150 115 130 95 110 75Z" fill="#9aab72"/><use href="#lily" x="45" y="0" width="115" height="115"/></svg>
+  <div class="date">Joinville, 11 de dezembro de 2026</div>
+  <div class="greet">Oi, pequena, tudo bem?</div>
+  <div class="orn">❦</div>
+
+  <p class="p">Independente de como nós estejamos, eu creio que eu precise “escrever” esse texto aqui para você, pois creio que cerca de algumas noites, eu venho carregando uma dor no meu peito, devido a sua falta.</p>
+
+  <p class="p">Esses últimos dias para mim têm sido difíceis, em diversas vezes eu sinto sua falta, das nossas conversas e de tudo o que nós refletíamos e conversávamos. Sinto saudade de ter você como a pessoa quem eu levava para qualquer lugar, em qualquer momento da minha vida, no qual me acompanhava e sempre conversava comigo. Aliás, de te amar, eu sempre amei sua companhia, como diversas outras coisas que eu amo em você, e como você consegue transformar meus dias mais ruins, em dias felizes, sem nenhuma dor.</p>
+
+  <p class="p">A realidade nos últimos dias, é que eu estou ficando sozinho novamente, estou “aprendendo” a viver com a minha própria companhia, que antes era guiada junto da sua. Eu tô aprendendo a comemorar as coisas, e passar pelas coisas difíceis sem muitas das vezes ter sua companhia para eu explicar de tudo e falar o quanto eu me importava com aquilo, e escutar o que você achava de tudo. Sinto saudade de no final de todas essas conversas, nós sempre terminarmos a ligação falando que nos amávamos, ou dormindo em ligação e nem percebendo KKKKKKKKKKKKKK.</p>
+
+  <p class="p">Nós vivemos tão pouco tempo, mas que em nossas consciências, foi tanto tempo...</p>
+
+  <p class="p">Nem paramos para perceber, mas se formos considerar, já estamos a cerca de 5/6 meses “juntos”, sendo amigos, ficantes, ex, entre tantos outros dilemas e codinomes que nós podemos nos atribuir.</p>
+
+  <p class="p">Eu sei de tudo o que aconteceu e de diversas outras pautas que já conversamos, honestamente eu não sei como está se sentindo agora, o que está pensando de mim em si e das coisas, mas acredite, em grande parte dos momentos você está na minha cabeça. Eu enxergo você em lugares que você nem está, escuto músicas que não se tem 1 segundo no qual eu não lembre de nós, lembre de você, como a pessoa que eu mais amo.</p>
+
+  <p class="p">Eu estou a cada dia que se passa te conhecendo mais e mais por mais que eu já conheça a minha pequena virobs…, eu tô aprendendo com você a como conseguir te compreender e entender o que eu te causei para eu poder te curar…</p>
+
+  <p class="p">Eu não quero outra pessoa, Vitória, eu não quero outro cabelo diferente do cacheado que eu mais amo, eu não quero outro olho com uma cor diferente do verde que tanto copia o meu (KKKKKKKKKK), eu não quero outra pessoa. Eu quero a minha virobs, a minha cara metade, quem realmente entende as minhas palhaçadas, tudo o que eu sinto, e aquilo que eu tanto desejo.</p>
+
+  <p class="p">Eu me arrependo de todas as dores no qual eu já te causei, minha princesa, me arrependo de como eu te fiz chorar, me arrependo de todas as vezes que eu te deixei com incertezas na cabeça, me arrependo de tudo isso.</p>
+
+  <div class="orn">❦</div>
+
+  <p class="p line">Princesa, eu preciso te dizer algo.</p>
+
+  <p class="p">Por mais que eu tenha te falado que não queria mais que nos desgastássemos com aquela situação (sim realmente, e cansativo comentar sobre), eu penso que você ainda assim tem dúvidas quanto a tudo, e dores principalmente. Eu entendo também que não resolvermos tudo isso, é a mesma coisa que deixar uma ferida grande sangrar e apenas colocar um band-aid sem estancar, não vai resolver o problema, vai apenas adiá-lo.</p>
+
+  <p class="p">Então, quando quiser conversar comigo para esclarecer o que for, seja para enfim você saber do que for, eu vou estar aqui para resolver isso. Afinal, eu quero poder viver algo com você, Vitória, por mais impossível que você pense ser e possível de acontecer.</p>
+
+  <p class="p line">Eu te amo e quero poder viver algo com você, princesa. 🤍</p>
+
+  <div class="orn">❦</div>
+
+  <p class="p">Bom, e como esse texto é um acúmulo de ideias e desabafos que eu queria te dizer, eu penso que também devo dizer quanto a mais uma coisinha, não sendo tão legal.</p>
+
+  <p class="p">Eu creio que todos esses acontecimentos, você pode ter mudado a sua visão a diversas coisas, pode estar confusa entre me amar e simplesmente, sei lá, tentar encontrar outra pessoa. (Eu simplesmente do fundo do meu coração, não quero que você vá, eu quero viver uma vida com você e a gente viver o mundo)</p>
+
+  <p class="p">Um relacionamento ele não é apenas feito pela intenção apenas de uma pessoa, mas sim de duas em conjunto. E nisso eu não sei o que você está pensando, se, sei lá, conversa com outra pessoa, honestamente eu não sei.</p>
+
+  <p class="p">Apenas peço do fundo do meu coração, que se esse for o caso, me fale e me diga, pois eu vou estar te esperando para poder vivermos um romance, afinal eu não me vejo com outra pessoa a não ser você no meu futuro.</p>
+
+  <p class="p">Claro, pode ser que as coisas mudem, os dias fiquem diferentes, mas eu ainda assim sempre vou te amar minha baixinha.</p>
+
+  <p class="p">Você sempre foi o meu diamante, a minha pequena criança, quem eu amo e mais quero proteger na minha vida (até mais que eu próprio KKKKKKK)</p>
+
+  <p class="p aside">(Sendo honesto? Ver você com outra pessoa iria acabar com meu coração, você significa tanta coisa para mim que eu não consigo nem descrever direito o quanto molda as coisas na minha volta. Claro, minha princesa, eu quero que você seja feliz independente de tudo, seja comigo ou não, mas pra mim basta apenas a ideia disso ocorrer para eu ficar ruim :()</p>
+
+  <p class="p">Você me motivou tanto nas minhas coisas, me demonstrou que realmente existe alguém como a mim, e de como eu tenho tantas coisas a descobrir diante do mundo.</p>
+
+  <div class="orn">❦</div>
+
+  <p class="p line">Eu sou quem eu realmente sou, com você Vitória Maria Adriano.</p>
+
+  <p class="p">Independente das dificuldades, eu quero poder te amar e mostrar que as coisas podem ser difíceis, mas não impossíveis.</p>
+
+  <p class="p line">Eu te amo.</p>
+
+  <div class="sign"><small>Ass:</small><span>Matheus 🤍</span></div>
+
+  <p class="ps"><svg class="mini" viewBox="0 0 100 100" aria-hidden="true"><use href="#lily"/></svg>P.S.: Os lírios cor-de-rosa, a sua flor favorita, simbolizam admiração, delicadeza e carinho. Foi nisso que pensei ao desenhar esta carta.</p>
+</article>
+<script>
+document.documentElement.classList.add('js');
+document.querySelectorAll('.orn').forEach(function(el){el.innerHTML='<span class="ln"></span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#lily"/></svg><span class="ln"></span>'});
+var items=document.querySelectorAll('.p');
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+  items.forEach(function(i){io.observe(i)});
+}else{items.forEach(function(i){i.classList.add('in')})}
+</script>
+</body>
+</html>
